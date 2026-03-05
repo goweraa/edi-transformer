@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edi-transformer"
+version = "0.1.0"
+description = "Parse raw EDI 204/214/990 files and output clean JSON"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+edi-transformer = "edi_transformer.cli:main"
